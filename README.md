@@ -32,10 +32,7 @@ It consists of **two components**:
 
 ---
 
-## 📸 Demo & Screenshots
-*(Optional: Add screenshots/GIFs of your extension popup and dashboard UI here for extra impact)*  
 
----
 
 ## 📂 Repositories
 - [Chrome Extension](https://github.com/Rushi-web446/My_Crome_Extention)  
